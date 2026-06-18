@@ -4,7 +4,7 @@
 > Rafael Orozco · Ángel Gómez  
 > Case: SMU-19-0043 · Dataset: CSISG 2018 Singapore E-Commerce Survey
 
-**[🚀 Live Demo — Streamlit App](#)** ← *(add link)*
+**[🚀 Live Demo — Streamlit App]( https://amazon-satisfaction-app-plzqkqyed8yhwpgr8a7vh4.streamlit.app/)** ←
 
 ---
 
